@@ -1,0 +1,8 @@
+{
+  "nombre": "Ada",
+  "edad": 37,
+  "lenguajes": [
+    "Python",
+    "Rust"
+  ]
+}

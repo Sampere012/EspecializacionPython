@@ -1,0 +1,16 @@
+{
+    "usuarios": [
+        {
+            "nombre": "esamper",
+            "edad": 27
+        },
+        {
+            "nombre": "sampere",
+            "edad": 25
+        },
+        {
+            "nombre": "lmojena",
+            "edad": 30
+        }
+    ]
+}
