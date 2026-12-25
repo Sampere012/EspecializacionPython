@@ -9,7 +9,7 @@ def total_por_producto(ruta: str) -> dict[str, float]:
             datos: dict[str, float] = csv.DictReader(f)
             for dato in datos:
                 producto = dato["producto"]
-                total = float(dato["cantidad"]) * float(dato["precio"])
+                total = int(dato["cantidad"]) * float(dato["precio"])
                 productos[producto] = productos.get(producto, 0.0) + total
     except FileNotFoundError as err:
         print(f"error -> {err}")

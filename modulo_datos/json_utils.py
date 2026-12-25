@@ -8,9 +8,6 @@ def guardar_config(ruta: str, config: dict) -> None:
             json.dump(config, f, ensure_ascii=False, indent=4)
     except FileNotFoundError as err:
         print(f"error -> {err}")
-    except json.JSONDecodeError as err:
-        print(f"error -> {err}")
-
 
 def cargar_config(ruta: str) -> dict:
     config: dict = {}
